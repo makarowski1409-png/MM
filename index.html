@@ -524,7 +524,7 @@ const KLAUZULA = {
   status: 'STATUS: AKTYWNA • OPŁATA: UŚMIECH'
 };
 let przeczytane = false;   // true po dojściu do 12/12
-const KONIEC = {t1: 'Szczęśliwego Nowego Roku!', t2: '', podpis: 'SM'};
+const KONIEC = {t1: 'Szczęśliwego Nowego Roku!', t2: '', podpis: 'Monika'};
 const INTRO = {h: 'Ostatnie godziny roku', t: ['Przeciągnij złotą wskazówkę zgodnie z ruchem zegara. Każda godzina odsłoni kolejną kartę.'], hint: '↻ przeciągnij wskazówkę'};
 
 const $ = id => document.getElementById(id), pick = a => a[Math.random() * a.length | 0], N = ROZDZIALY.length, RM = ['XII', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI'];
@@ -1219,7 +1219,7 @@ $('card').addEventListener('scroll', () => { const c = $('card'), b = c.getBound
 })();
 </script>
 <dialog id="klauzula" aria-labelledby="kl-h">
-  <div class="pieczec" aria-hidden="true">SM</div>
+  <div class="pieczec" aria-hidden="true">MK</div>
   <h3 id="kl-h"></h3>
   <div class="kreska" aria-hidden="true">✦</div>
   <p></p>
@@ -1272,7 +1272,7 @@ $('card').addEventListener('scroll', () => { const c = $('card'), b = c.getBound
       <div class="list"><b>2027</b><span>Właśnie się zaczyna</span></div>
       <div class="przod"></div>
       <div class="klapa"></div>
-      <div class="lak">SM</div>
+      <div class="lak">MK</div>
     </div>
     <div class="o-dotknij">dotknij, aby otworzyć</div>
     <div class="o-data">31 · 12 · 2026</div>
